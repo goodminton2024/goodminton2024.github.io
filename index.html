@@ -92,6 +92,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media (max-width:420px){.menu ul{grid-template-columns:1fr}.menu-btn{width:40px;height:40px}}
 @media (prefers-reduced-motion:reduce){.menu-btn span{transition:none}}
 @media (max-width:520px){.navbtns{gap:2px}.nav .btn{font-size:.82rem}.nav .btn-coach{padding:8px 6px}.nav .btn-shuttle{padding:9px 16px;font-size:.92rem}.brand img{height:44px}.xs-hide{display:none}}
+@media (max-width:400px){.nav .wrap{gap:6px}.brand img{height:38px}.nav .btn-coach{padding:8px 4px;font-size:.78rem}.nav .btn-shuttle{padding:8px 12px;font-size:.86rem}.menu-btn{width:38px;height:38px;margin-left:2px}}
 
 /* Hero */
 .hero{position:relative;background:var(--grad);color:#fff;overflow:hidden;isolation:isolate}
@@ -297,7 +298,7 @@ footer{padding-block:32px;font-size:.9rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer nav{display:flex;flex-wrap:wrap;gap:18px}
 footer a{text-underline-offset:4px}
-.fab{position:fixed;z-index:2147483000;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:999px;background:#1f8f4e;color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;box-shadow:0 6px 18px rgba(20,35,63,.25);transition:transform .15s ease}
+.fab{position:fixed;z-index:2147483000;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:999px;background:#1f8f4e;color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;box-shadow:0 6px 18px rgba(20,35,63,.25);transition:transform .15s ease}
 .fab:hover{transform:translateY(-2px)}
 @media (max-width:520px){.fab span{display:none}.fab{padding:14px}}
 footer{padding-bottom:96px}
@@ -311,6 +312,7 @@ footer{padding-bottom:96px}
   <div class="wrap">
     <a class="brand" href="#top"><img src="/logo.webp" alt="Goodminton Badminton Centre" width="64" height="56"></a>
     <div class="navbtns">
+      <a class="btn btn-coach" href="#restring">Stringing</a>
       <a class="btn btn-coach" href="/coaching/">Coaching</a>
       <a class="btn btn-shuttle" href="https://goodmintonbc.skedda.com/" target="_blank" rel="noopener"><span>Book<span class="xs-hide"> a court</span> →</span></a>
       <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
