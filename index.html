@@ -20,7 +20,7 @@
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://goodminton.com.au/og-image.jpg">
-<link rel="preload" as="image" href="/img/hero-smash.webp">
+<link rel="preload" as="image" href="/img/netfive-big.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsActivityLocation", "name": "Goodminton Badminton Centre", "priceRange": "$15–$27", "description": "Four dedicated badminton courts in Browns Plains, Logan, with online booking, social play, coaching, racket hire and restringing.", "url": "https://goodminton.com.au/", "logo": "https://goodminton.com.au/logo.webp", "image": "https://goodminton.com.au/og-image.jpg", "address": {"@type": "PostalAddress", "streetAddress": "1/71 Eastern Road", "addressLocality": "Browns Plains", "addressRegion": "QLD", "postalCode": "4118", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "07:00", "closes": "23:00"}], "sameAs": ["https://www.instagram.com/goodmintonbc/", "https://www.facebook.com/profile.php?id=61570935761705", "https://www.tiktok.com/@Goodmintonbadminton"], "potentialAction": {"@type": "ReserveAction", "target": "https://goodmintonbc.skedda.com/booking", "name": "Book a court"}, "geo": {"@type": "GeoCoordinates", "latitude": -27.6652347, "longitude": 153.0498229}, "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJifBmeABHkWsRwJgwV8Z7dRM", "areaServed": [{"@type": "City", "name": "Browns Plains"}, {"@type": "City", "name": "Logan"}, {"@type": "City", "name": "Regents Park"}, {"@type": "City", "name": "Heritage Park"}, {"@type": "City", "name": "Hillcrest"}, {"@type": "City", "name": "Crestmead"}, {"@type": "City", "name": "Marsden"}, {"@type": "City", "name": "Park Ridge"}], "sport": "Badminton"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How far ahead can I book?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 30 days. For long-term bookings, message us on WhatsApp."}}, {"@type": "Question", "name": "My door link hasn't arrived", "acceptedAnswer": {"@type": "Answer", "text": "Check your junk or spam folder first. If it isn't there, message us on WhatsApp."}}, {"@type": "Question", "name": "Am I insured while I play?", "acceptedAnswer": {"@type": "Answer", "text": "Play is at your own risk. Our public liability insurance does not cover sports injuries, so we recommend your own personal accident or health cover."}}, {"@type": "Question", "name": "Where are the full rules?", "acceptedAnswer": {"@type": "Answer", "text": "In our terms and conditions."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Community Badminton", "description": "Logan City Council Active & Healthy program run by PlayOn Badminton. Kids, teens and adults of all skill levels welcome. $5 per person per session.", "startDate": "2027-01-05T18:00:00+10:00", "endDate": "2027-06-29T19:00:00+10:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "eventSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "byDay": "https://schema.org/Tuesday", "startTime": "18:00", "endTime": "19:00", "startDate": "2027-01-05", "endDate": "2027-06-29", "scheduleTimezone": "Australia/Brisbane"}, "location": {"@type": "Place", "name": "Goodminton Badminton Centre", "address": {"@type": "PostalAddress", "streetAddress": "1/71 Eastern Road", "addressLocality": "Browns Plains", "addressRegion": "QLD", "postalCode": "4118", "addressCountry": "AU"}}, "organizer": {"@type": "SportsOrganization", "name": "PlayOn Badminton Club Inc"}, "offers": {"@type": "Offer", "price": "5", "priceCurrency": "AUD", "url": "https://logan-events.bookable.net.au/#!/event-detail/ev_fc5c457362504563a0141a9d09e159ac", "availability": "https://schema.org/InStock"}}</script>
@@ -93,8 +93,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* Hero: the real venue, no filter */
 .hero{overflow:hidden;position:relative;color:#fff;min-height:min(88vh,780px);display:flex;align-items:flex-end;background:#0c1222;padding:0}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(9,13,26,.96) 0%,rgba(9,13,26,.72) 42%,rgba(9,13,26,.2) 80%),linear-gradient(to right,rgba(9,13,26,.6),rgba(9,13,26,0) 65%)}
 .hero .w{text-shadow:0 1px 12px rgba(0,0,0,.35);position:relative;z-index:1;width:100%;padding-block:0 clamp(40px,6vw,72px)}
 .hero .where{color:var(--mint);font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-bottom:16px}
@@ -338,7 +337,7 @@ footer a:hover{text-decoration:underline}
 .howhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,5vw,56px)}
 .howhead .head{margin-bottom:0}
 .hf{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 24px 50px -24px rgba(12,18,34,.45)}
-.hf img{width:100%;height:auto}
+.hf img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 18%}
 @media (max-width:860px){.howhead{grid-template-columns:1fr}}
 .sign{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);padding:0!important;gap:0!important}
 .rules{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important}
@@ -385,19 +384,10 @@ footer a:hover{text-decoration:underline}
 .rv-card figcaption{font-weight:700;font-size:.9rem;color:var(--muted)}
 .rv-more{margin-top:22px}
 @media (max-width:900px){.rv-grid{grid-template-columns:1fr}}
-@media (max-width:720px){.hero picture img{object-position:34% 50%}}
+@media (max-width:720px){.hero picture img{object-position:58% 35%}}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media (min-width:900px){
-  .hero picture{left:auto;right:0;width:min(46%,640px);overflow:hidden}
-  .hero .fadeL{position:absolute;top:0;bottom:0;right:0;width:min(46%,640px);z-index:1;pointer-events:none;background:linear-gradient(to right,#0c1222 0%,rgba(12,18,34,.75) 18%,rgba(12,18,34,.2) 45%,rgba(12,18,34,0) 65%)}
-  .hero picture img{object-position:62% 25%}
-  .hero picture::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,#0c1222 0%,#0c1222 4%,rgba(12,18,34,.7) 22%,rgba(12,18,34,.15) 48%,rgba(12,18,34,0) 65%)}
-  .hero picture{z-index:0}
-  .hero h1{font-size:clamp(3rem,5.2vw,4.8rem);max-width:12ch}
-  .hero::after{background:linear-gradient(to top,rgba(9,13,26,.7) 0%,rgba(9,13,26,0) 35%)!important}
-  .hero .htext{max-width:58%}
-}
+
 </style>
 </head>
 <body>
@@ -442,9 +432,8 @@ footer a:hover{text-decoration:underline}
 <main id="top">
   <section class="hero">
     <picture>
-      <img src="/img/hero-smash.webp" alt="A player jumping for a smash at Goodminton, Browns Plains" width="1080" height="1560">
+      <img src="/img/netfive-big.webp" alt="Players high-fiving over the net after a game at Goodminton, Browns Plains" width="1100" height="653">
     </picture>
-    <span class="fadeL" aria-hidden="true"></span>
     <div class="w">
       <div class="htext">
       <p class="live" id="live" hidden><i></i><span></span></p>
@@ -507,7 +496,7 @@ footer a:hover{text-decoration:underline}
         <p class="lab">No front desk needed</p>
         <h2>How a visit works</h2>
       </div>
-      <figure class="hf"><img src="/img/netfive-big.webp" alt="Players high-fiving over the net after a game" width="1100" height="653" loading="lazy"></figure>
+      <figure class="hf"><img src="/img/hero-smash.webp" alt="A player jumping for a smash at Goodminton" width="1080" height="1560" loading="lazy"></figure>
       </div>
       <ol class="steps">
         <li><h3>Book and pay</h3><p>Choose your court and time online.</p></li>
