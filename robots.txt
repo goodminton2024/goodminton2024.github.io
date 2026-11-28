@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goodminton.com.au/sitemap.xml
