@@ -88,7 +88,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .drawer a{display:block;padding:12px 0;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid #eef0f4}
 @media (max-width:960px){.links,.bar .desk{display:none}.mob{display:flex}}
 @media (min-width:961px){.drawer{display:none!important}}
-@media (max-width:440px){.hero .cta .btn{padding:14px 18px;font-size:.88rem}.hero .where{font-size:.74rem}}
+@media (max-width:440px){.hero .cta .btn{padding:18px 30px;font-size:1rem}.hero .where{font-size:.74rem}}
 @media (max-width:420px){.logo img{height:42px}.mob{gap:10px}.mob a.t{font-size:.84rem}.bar .btn{padding:10px 14px}}
 
 /* Hero: the real venue, no filter */
@@ -100,6 +100,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero h1{font-size:clamp(2.9rem,7.2vw,6.3rem);font-stretch:66%;font-weight:900;font-style:italic;text-transform:uppercase;line-height:.92;max-width:16ch;letter-spacing:-.01em}
 .hero h1 em{font-style:italic;color:var(--mint)}
 .hero .sub{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:540px;margin-top:20px;color:rgba(255,255,255,.88)}
+.hero .cta .btn{font-size:1.1rem;padding:20px 40px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 
 /* Fact strip */
@@ -334,7 +335,7 @@ footer a:hover{text-decoration:underline}
 .courtside{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
 .courtside img{width:100%;height:auto}
 @media (max-width:860px){.wkhead{grid-template-columns:1fr}}
-.howhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,5vw,56px)}
+.howhead{display:block;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,5vw,56px)}
 .howhead .head{margin-bottom:0}
 .hf{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 24px 50px -24px rgba(12,18,34,.45)}
 .hf img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 18%}
@@ -442,7 +443,6 @@ footer a:hover{text-decoration:underline}
       <p class="sub">Four badminton courts, open 7am to 11pm every day. Courts from $15 an hour.</p>
       <div class="cta">
         <a class="btn btn-post" href="https://goodmintonbc.skedda.com/booking" target="_blank" rel="noopener">Book a court →</a>
-        <a class="btn btn-line" href="#prices">See prices</a>
       </div>
       </div>
     </div>
@@ -496,7 +496,6 @@ footer a:hover{text-decoration:underline}
         <p class="lab">No front desk needed</p>
         <h2>How a visit works</h2>
       </div>
-      <figure class="hf"><img src="/img/hero-smash.webp" alt="A player jumping for a smash at Goodminton" width="1080" height="1560" loading="lazy"></figure>
       </div>
       <ol class="steps">
         <li><h3>Book and pay</h3><p>Choose your court and time online.</p></li>
@@ -639,7 +638,7 @@ footer a:hover{text-decoration:underline}
             <li><span>Rush service</span><b>+$5</b></li>
             <li><span>Logo stencil</span><b>+$1</b></li>
           </ul>
-          <p><a class="more" href="https://wa.me/61493233772" target="_blank" rel="noopener">Book a restring on WhatsApp →</a></p>
+          <p><a class="more" href="https://stringing.goodminton.com.au" target="_blank" rel="noopener">Book a restring online →</a></p>
         </article>
         <article id="hire">
           <p class="lab">Add-on</p>
@@ -663,7 +662,7 @@ footer a:hover{text-decoration:underline}
         <figure class="rv-card"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>The staff and owner are welcoming and supportive. The courts boast excellent lighting, top-notch flooring, and spotless facilities. It's fantastic to see a new badminton court available in town!</blockquote><figcaption>Scott S. · Google review</figcaption></figure>
         <figure class="rv-card"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>Good experience. Travelled from Ipswich to there to play Badminton. Easy to check-in and payment process is seamless.</blockquote><figcaption>Durga V. · Google review</figcaption></figure>
       </div>
-      <p class="rv-more"><a class="more" href="https://www.google.com/maps/place/?q=place_id:ChIJifBmeABHkWsRwJgwV8Z7dRM" target="_blank" rel="noopener">Read all our reviews on Google →</a></p>
+      <p class="rv-more"><a class="more" href="https://search.google.com/local/reviews?placeid=ChIJifBmeABHkWsRwJgwV8Z7dRM" target="_blank" rel="noopener">Read all our reviews on Google →</a></p>
     </div>
   </section>
 
